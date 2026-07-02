@@ -1,0 +1,4 @@
+# Nur die App selbst wird hochgeladen, private Notizen und Hilfsdateien bleiben lokal
+ANLEITUNG.md
+Start-Testserver.bat
+.claude/
